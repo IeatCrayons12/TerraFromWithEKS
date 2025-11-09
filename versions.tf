@@ -4,13 +4,13 @@ terraform {
   required_providers {
     aws = {
       source  = "hashicorp/aws"
-      version = "~> 5.0"
+      version = ">= 5.25.0"
     }
   }
 
   backend "s3" {
-    bucket = "my-eks-terraform-state"
-    key    = "eks/terraform.tfstate"
+    bucket = "khamushu-eks-terraform-state"
+    key    = "env/dev/terraform.tfstate"
     region = "ap-southeast-1"
   }
 }

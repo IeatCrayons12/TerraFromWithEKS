@@ -1,9 +1,11 @@
 variable "region" {
-  type    = string
-  default = "ap-southeast-1"
+  description = "AWS region"
+  type        = string
+  default     = "ap-southeast-1"
 }
 
 variable "profile" {
-  type    = string
-  default = "default"
+  description = "AWS profile"
+  type        = string
+  default     = "default"
 }
